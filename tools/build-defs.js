@@ -221,6 +221,46 @@ function copyDir(from, to) {
 fs.rmSync(SITE_OUT, { recursive: true, force: true });
 copyDir(OUT, SITE_OUT);
 
+// VIA uses the hash embedded in index.html to invalidate its local definition
+// cache. Keep it in sync with the generated definitions so returning users do
+// not keep an older support list after a deployment.
+const indexPath = path.join(ROOT, 'index.html');
+if (fs.existsSync(indexPath)) {
+  const before = fs.readFileSync(indexPath, 'utf8');
+  const after = before.replace(
+    /(<script id="definition_hash" data-hash=")[0-9a-f]{64}(")/,
+    '$1' + hash + '$2'
+  );
+  if (after === before && !before.includes('data-hash="' + hash + '"')) {
+    errors.push('index.html 缺少可更新的 definition_hash');
+  } else if (after !== before) {
+    fs.writeFileSync(indexPath, after);
+  }
+}
+
+// Validate every public path used by the web app, not just dist/. A missing
+// tabkb entry makes the device undiscoverable; a missing site definition
+// leaves the connection stuck after the user selects the keyboard.
+for (const ver of ['v2', 'v3']) {
+  for (const vpid of ids[ver]) {
+    const filename = fileMap[ver][String(vpid)];
+    for (const base of [OUT, SITE_OUT]) {
+      const file = path.join(base, ver, filename);
+      try {
+        const def = JSON.parse(fs.readFileSync(file, 'utf8'));
+        if (def.vendorProductId !== vpid || !def.name || !def.layouts) {
+          throw new Error('vendorProductId、name 或 layouts 不完整');
+        }
+      } catch (e) {
+        errors.push(path.relative(ROOT, file) + ' 校验失败: ' + e.message);
+      }
+    }
+    if (!JSON.parse(fs.readFileSync(path.join(TABKB_OUT, 'supported_kbs.json'), 'utf8'))[ver].includes(vpid)) {
+      errors.push('tabkb/supported_kbs.json 的 ' + ver + ' 列表缺少 ' + vpid);
+    }
+  }
+}
+
 console.log(
   '[build-defs] v2=' + ids.v2.length + ' v3=' + ids.v3.length +
   '（转换 ' + converted + ' / 成品直投 ' + passthrough + '）hash=' + hash
