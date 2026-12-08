@@ -445,6 +445,24 @@
               ]
             }
           ]
+        },
+        {
+          "label": "触发性能",
+          "content": [
+            {
+              "label": "触发点 AP（触底行程 %）",
+              "type": "range",
+              "options": [
+                10,
+                90
+              ],
+              "content": [
+                "id_czm_ap_pct",
+                0,
+                4
+              ]
+            }
+          ]
         }
       ]
     }
