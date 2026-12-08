@@ -205,6 +205,10 @@
     {
       "name": "NKRO Toggle",
       "title": "Toggle between full NKRO and 6-key rollover"
+    },
+    {
+      "name": "Factory Reset",
+      "title": "Factory reset: restore defaults and clear all learned bottom-out levels"
     }
   ],
   "menus": [
@@ -245,6 +249,24 @@
                 "id_czm_bootloader_kb",
                 0,
                 2
+              ]
+            }
+          ]
+        },
+        {
+          "label": "触发性能",
+          "content": [
+            {
+              "label": "触发点 AP（触底行程 %）",
+              "type": "range",
+              "options": [
+                10,
+                90
+              ],
+              "content": [
+                "id_czm_ap_pct",
+                0,
+                4
               ]
             }
           ]
