@@ -81,7 +81,6 @@
               ],
               "options": [
                 "All Off",
-                "Solid Color",
                 "Gradient Left/Right",
                 "Breathing",
                 "Band Sat.",
@@ -136,7 +135,7 @@
               ]
             },
             {
-              "showIf": "{id_qmk_rgb_matrix_effect} != 0 && {id_qmk_rgb_matrix_effect} != 24 && {id_qmk_rgb_matrix_effect} != 28 && {id_qmk_rgb_matrix_effect} != 29 && {id_qmk_rgb_matrix_effect} != 32",
+              "showIf": "{id_qmk_rgb_matrix_effect} != 0 && {id_qmk_rgb_matrix_effect} != 21",
               "label": "Color / 颜色",
               "type": "color",
               "content": [

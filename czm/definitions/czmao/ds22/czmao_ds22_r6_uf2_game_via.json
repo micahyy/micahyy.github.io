@@ -207,6 +207,8 @@
               "options": [
                 "All Off",
                 "Solid Color",
+                "Alphas Mods",
+                "Gradient Up/Down",
                 "Gradient Left/Right",
                 "Breathing",
                 "Band Sat.",
@@ -226,12 +228,17 @@
                 "Dual Beacon",
                 "Rainbow Beacon",
                 "Rainbow Pinwheels",
+                "Flower Blooming",
                 "Raindrops",
                 "Jellybean Raindrops",
                 "Hue Breathing",
                 "Hue Pendulum",
                 "Hue Wave",
+                "Pixel Rain",
+                "Pixel Flow",
+                "Pixel Fractal",
                 "Typing Heatmap",
+                "Digital Rain",
                 "Solid Reactive Simple",
                 "Solid Reactive",
                 "Solid Reactive Wide",
@@ -243,7 +250,12 @@
                 "Splash",
                 "Multi Splash",
                 "Solid Splash",
-                "Solid Multi Splash"
+                "Solid Multi Splash",
+                "Starlight Smooth",
+                "Starlight",
+                "Starlight Dual Sat",
+                "Starlight Dual Hue",
+                "Riverflow"
               ]
             },
             {
@@ -261,7 +273,7 @@
               ]
             },
             {
-              "showIf": "{id_qmk_rgb_matrix_effect} != 0 && {id_qmk_rgb_matrix_effect} != 24 && {id_qmk_rgb_matrix_effect} != 28 && {id_qmk_rgb_matrix_effect} != 29 && {id_qmk_rgb_matrix_effect} != 32",
+              "showIf": "{id_qmk_rgb_matrix_effect} != 0 && {id_qmk_rgb_matrix_effect} != 25 && {id_qmk_rgb_matrix_effect} != 29 && {id_qmk_rgb_matrix_effect} != 30 && {id_qmk_rgb_matrix_effect} != 33",
               "label": "Color / 颜色",
               "type": "color",
               "content": [
