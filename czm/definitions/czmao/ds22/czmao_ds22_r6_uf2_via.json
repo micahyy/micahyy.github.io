@@ -98,9 +98,6 @@
               "options": [
                 "All Off",
                 "Solid Color",
-                "Alphas Mods",
-                "Gradient Up/Down",
-                "Gradient Left/Right",
                 "Breathing",
                 "Band Sat.",
                 "Band Val.",
@@ -164,7 +161,7 @@
               ]
             },
             {
-              "showIf": "{id_qmk_rgb_matrix_effect} != 0 && {id_qmk_rgb_matrix_effect} != 25 && {id_qmk_rgb_matrix_effect} != 29 && {id_qmk_rgb_matrix_effect} != 30 && {id_qmk_rgb_matrix_effect} != 33",
+              "showIf": "{id_qmk_rgb_matrix_effect} != 0 && {id_qmk_rgb_matrix_effect} != 22 && {id_qmk_rgb_matrix_effect} != 26 && {id_qmk_rgb_matrix_effect} != 27 && {id_qmk_rgb_matrix_effect} != 30",
               "label": "Color / 颜色",
               "type": "color",
               "content": [
