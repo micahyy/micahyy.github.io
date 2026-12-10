@@ -331,9 +331,6 @@
               ],
               "options": [
                 "All Off",
-                "Solid Color",
-                "Alphas Mods",
-                "Gradient Up/Down",
                 "Gradient Left/Right",
                 "Breathing",
                 "Band Sat.",
@@ -358,11 +355,7 @@
                 "Hue Breathing",
                 "Hue Pendulum",
                 "Hue Wave",
-                "Pixel Rain",
-                "Pixel Flow",
-                "Pixel Fractal",
                 "Typing Heatmap",
-                "Digital Rain",
                 "Solid Reactive Simple",
                 "Solid Reactive",
                 "Solid Reactive Wide",
@@ -371,7 +364,7 @@
                 "Solid Reactive Multi Cross",
                 "Solid Reactive Nexus",
                 "Solid Reactive Multi Nexus",
-                "Spash",
+                "Splash",
                 "Multi Splash",
                 "Solid Splash",
                 "Solid Multi Splash"
@@ -392,7 +385,7 @@
               ]
             },
             {
-              "showIf": "{id_qmk_rgb_matrix_effect} != 0 && {id_qmk_rgb_matrix_effect} != 24 && {id_qmk_rgb_matrix_effect} != 28 && {id_qmk_rgb_matrix_effect} != 29 && {id_qmk_rgb_matrix_effect} != 32",
+              "showIf": "{id_qmk_rgb_matrix_effect} != 0 && {id_qmk_rgb_matrix_effect} != 21",
               "label": "Color",
               "type": "color",
               "content": [
