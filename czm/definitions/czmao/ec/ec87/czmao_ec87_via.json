@@ -331,6 +331,7 @@
               ],
               "options": [
                 "All Off",
+                "Solid Color",
                 "Gradient Left/Right",
                 "Breathing",
                 "Band Sat.",
@@ -385,7 +386,7 @@
               ]
             },
             {
-              "showIf": "{id_qmk_rgb_matrix_effect} != 0 && {id_qmk_rgb_matrix_effect} != 21",
+              "showIf": "{id_qmk_rgb_matrix_effect} != 0 && {id_qmk_rgb_matrix_effect} != 22",
               "label": "Color",
               "type": "color",
               "content": [
