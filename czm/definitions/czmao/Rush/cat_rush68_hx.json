@@ -92,6 +92,42 @@
       ]
     },
     {
+      "label": "灯带",
+      "content": [
+        {
+          "label": "副板下灯条",
+          "content": [
+            {
+              "label": "灯效模式",
+              "type": "dropdown",
+              "content": ["id_czm_bar_mode_kb", 0, 4],
+              "options": ["关闭", "常亮", "呼吸", "彩虹流动", "追光"]
+            },
+            {
+              "showIf": "{id_czm_bar_mode_kb} != 0",
+              "label": "亮度",
+              "type": "range",
+              "options": [0, 255],
+              "content": ["id_czm_bar_brightness_kb", 0, 5]
+            },
+            {
+              "showIf": "{id_czm_bar_mode_kb} != 0",
+              "label": "速度",
+              "type": "range",
+              "options": [0, 255],
+              "content": ["id_czm_bar_speed_kb", 0, 6]
+            },
+            {
+              "showIf": "{id_czm_bar_mode_kb} != 0 && {id_czm_bar_mode_kb} != 3",
+              "label": "颜色",
+              "type": "color",
+              "content": ["id_czm_bar_color_kb", 0, 7]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "label": "功能",
       "content": [
         {
@@ -113,17 +149,6 @@
               "label": "全键无冲 (NKRO)",
               "type": "toggle",
               "content": ["id_czm_nkro_kb", 0, 3]
-            }
-          ]
-        },
-        {
-          "label": "副板下灯条",
-          "content": [
-            {
-              "label": "灯效模式",
-              "type": "dropdown",
-              "content": ["id_czm_bar_mode_kb", 0, 4],
-              "options": ["关闭", "常亮", "呼吸", "彩虹流动", "追光"]
             }
           ]
         }
