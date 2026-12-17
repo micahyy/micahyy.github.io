@@ -25,7 +25,8 @@
     var b=document.body;
     if(!b) return;
     if(document.documentElement.classList.contains('micah-no-nav')){
-      b.style.removeProperty('padding-top'); b.style.removeProperty('box-sizing'); return;
+      b.style.removeProperty('padding-top'); b.style.removeProperty('box-sizing');
+      var r0=document.getElementById('root'); if(r0) r0.style.removeProperty('position'); return;
     }
     var n=navEl();
     if(!n) return;
@@ -33,6 +34,8 @@
     if(!(h>GAP)) return;
     b.style.setProperty('box-sizing','border-box','important');
     b.style.setProperty('padding-top',h+'px','important');
+    var r=document.getElementById('root');
+    if(r) r.style.setProperty('position','relative','important');
   }
   function start(){
     apply(); observe();
