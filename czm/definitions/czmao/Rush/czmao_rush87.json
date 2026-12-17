@@ -289,5 +289,53 @@
                 "5,12\n\n\n4,2"
             ]
 		]
-	}
+	},
+	"menus": [
+	  {
+	    "label": "控制",
+	    "content": [
+	      {
+	        "label": "常规",
+	        "content": [
+	          {
+	            "label": "全键无冲（仅 USB 生效）",
+	            "type": "toggle",
+	            "content": [
+	              "id_magic_nkro",
+	              19,
+	              1
+	            ]
+	          },
+	          {
+	            "label": "恢复出厂设置（清空键位与配置）",
+	            "type": "toggle",
+	            "content": [
+	              "id_firmware_config_reset",
+	              16,
+	              2
+	            ]
+	          },
+	          {
+	            "label": "重启键盘",
+	            "type": "toggle",
+	            "content": [
+	              "id_firmware_reboot",
+	              16,
+	              3
+	            ]
+	          },
+	          {
+	            "label": "进入 Bootloader（弹 UF2 盘）",
+	            "type": "toggle",
+	            "content": [
+	              "id_firmware_dfu",
+	              16,
+	              1
+	            ]
+	          }
+	        ]
+	      }
+	    ]
+	  }
+	]
 }
