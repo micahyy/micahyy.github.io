@@ -331,6 +331,27 @@
 	            ]
 	          }
 	        ]
+	      },
+	      {
+	        "label": "输入性能",
+	        "content": [
+	          {
+	            "label": "去抖时间（切档即时生效并保存，重启不丢）",
+	            "type": "dropdown",
+	            "content": [
+	              "id_czmao_debounce",
+	              0,
+	              4
+	            ],
+	            "options": [
+	              "1 ms（最快响应，默认）",
+	              "2 ms",
+	              "3 ms",
+	              "4 ms",
+	              "5 ms（最稳）"
+	            ]
+	          }
+	        ]
 	      }
 	    ]
 	  }
