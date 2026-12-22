@@ -9,20 +9,6 @@
   "keycodes": [
     "qmk_lighting"
   ],
-  "layers": [
-    {
-      "name": "Base"
-    },
-    {
-      "name": "Fn"
-    },
-    {
-      "name": "Fn2"
-    },
-    {
-      "name": "Fn3"
-    }
-  ],
   "customKeycodes": [
     {
       "name": "BarTOGG",
