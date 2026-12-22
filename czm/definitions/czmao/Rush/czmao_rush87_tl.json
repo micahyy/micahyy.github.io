@@ -177,10 +177,10 @@
   "menus": [
     "qmk_rgb_matrix",
     {
-      "label": "灯带",
+      "label": "背部轮廓灯带",
       "content": [
         {
-          "label": "背部轮廓灯带（26 颗）",
+          "label": "灯效设置（26 颗）",
           "content": [
             {
               "label": "灯效模式",
