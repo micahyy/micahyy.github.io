@@ -183,6 +183,77 @@
   "menus": [
     "qmk_rgb_matrix",
     {
+      "label": "灯带",
+      "content": [
+        {
+          "label": "背部轮廓灯带（26 颗）",
+          "content": [
+            {
+              "label": "灯效模式",
+              "type": "dropdown",
+              "content": [
+                "id_czmao_bar_mode",
+                0,
+                4
+              ],
+              "options": [
+                "关闭",
+                "常亮",
+                "呼吸",
+                "彩虹氛围",
+                "彩虹漩涡",
+                "蛇形",
+                "骑士",
+                "圣诞",
+                "静态渐变",
+                "色彩测试",
+                "上下交替",
+                "星星闪烁"
+              ]
+            },
+            {
+              "showIf": "{id_czmao_bar_mode} != 0",
+              "label": "亮度",
+              "type": "range",
+              "options": [
+                0,
+                255
+              ],
+              "content": [
+                "id_czmao_bar_brightness",
+                0,
+                5
+              ]
+            },
+            {
+              "showIf": "{id_czmao_bar_mode} != 0",
+              "label": "速度",
+              "type": "range",
+              "options": [
+                0,
+                255
+              ],
+              "content": [
+                "id_czmao_bar_speed",
+                0,
+                6
+              ]
+            },
+            {
+              "showIf": "{id_czmao_bar_mode} != 0 && {id_czmao_bar_mode} != 3",
+              "label": "颜色",
+              "type": "color",
+              "content": [
+                "id_czmao_bar_color",
+                0,
+                7
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "label": "控制",
       "content": [
         {
