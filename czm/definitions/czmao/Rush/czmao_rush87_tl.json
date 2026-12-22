@@ -9,6 +9,32 @@
   "keycodes": [
     "qmk_lighting"
   ],
+  "layers": [
+    {
+      "name": "Base"
+    },
+    {
+      "name": "Fn"
+    },
+    {
+      "name": "Fn2"
+    },
+    {
+      "name": "Fn3"
+    }
+  ],
+  "customKeycodes": [
+    {
+      "name": "BarTOGG",
+      "title": "背部轮廓灯带 开/关（关后再按回到上次灯效）",
+      "shortName": "BAR"
+    },
+    {
+      "name": "BarNEXT",
+      "title": "背部轮廓灯带 灯效切换（跳过关闭）",
+      "shortName": "BAR+"
+    }
+  ],
   "layouts": {
     "keymap": [
       [
