@@ -19,6 +19,46 @@
       "name": "BarNEXT",
       "title": "背部轮廓灯带 灯效切换（跳过关闭）",
       "shortName": "BAR+"
+    },
+    {
+      "name": "BarVALU",
+      "title": "背部轮廓灯带 亮度 加",
+      "shortName": "BR↑"
+    },
+    {
+      "name": "BarVALD",
+      "title": "背部轮廓灯带 亮度 减",
+      "shortName": "BR↓"
+    },
+    {
+      "name": "BarHUEU",
+      "title": "背部轮廓灯带 色相 加",
+      "shortName": "BH↑"
+    },
+    {
+      "name": "BarHUED",
+      "title": "背部轮廓灯带 色相 减",
+      "shortName": "BH↓"
+    },
+    {
+      "name": "BarSATU",
+      "title": "背部轮廓灯带 饱和 加",
+      "shortName": "BS↑"
+    },
+    {
+      "name": "BarSATD",
+      "title": "背部轮廓灯带 饱和 减",
+      "shortName": "BS↓"
+    },
+    {
+      "name": "BarSPDU",
+      "title": "背部轮廓灯带 速度 加",
+      "shortName": "BP↑"
+    },
+    {
+      "name": "BarSPDD",
+      "title": "背部轮廓灯带 速度 减",
+      "shortName": "BP↓"
     }
   ],
   "layouts": {
