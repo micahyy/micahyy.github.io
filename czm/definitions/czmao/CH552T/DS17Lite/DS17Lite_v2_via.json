@@ -1,0 +1,110 @@
+{
+  "name": "DS17Lite v2",
+  "vendorId": "0x4A17",
+  "productId": "0x4A52",
+  "matrix": {
+    "rows": 5,
+    "cols": 4
+  },
+  "layouts": {
+    "keymap": [
+      ["0,1", "0,2", "0,3", "0,0"],
+      ["1,1", "1,2", "1,3", {"h": 2}, "1,0"],
+      ["2,1", "2,2", "2,3"],
+      ["3,1", "3,2", "3,3", {"h": 2}, "4,3"],
+      [{"w": 2}, "3,0", "4,2"]
+    ]
+  },
+  "customKeycodes": [
+    {"name": "拨盘\n-", "title": "拨盘反转（DIAL_ENABLE 关闭，本板无效）", "shortName": "拨盘-"},
+    {"name": "拨盘\n按下", "title": "拨盘按压（DIAL_ENABLE 关闭，本板无效）", "shortName": "拨盘B"},
+    {"name": "拨盘\n+", "title": "拨盘正转（DIAL_ENABLE 关闭，本板无效）", "shortName": "拨盘+"},
+    {"name": "TO(0)", "title": "切换到第 0 层", "shortName": "TO(0)"},
+    {"name": "TO(1)", "title": "切换到第 1 层", "shortName": "TO(1)"},
+    {"name": "FN(0)", "title": "按住临时第 0 层", "shortName": "FN(0)"},
+    {"name": "MO(1)", "title": "按住临时第 1 层（FN 灯变色）", "shortName": "MO(1)"},
+    {"name": "TD(0)", "title": "停用：本固件未实现 Tap Dance", "shortName": "TD(0)"},
+    {"name": "TD(1)", "title": "停用：本固件未实现 Tap Dance", "shortName": "TD(1)"},
+    {"name": "TD(2)", "title": "停用：本固件未实现 Tap Dance", "shortName": "TD(2)"},
+    {"name": "TD(3)", "title": "停用：本固件未实现 Tap Dance", "shortName": "TD(3)"},
+    {"name": "TD(4)", "title": "停用：本固件未实现 Tap Dance", "shortName": "TD(4)"},
+    {"name": "切换\n灯效", "title": "切换灯效模式", "shortName": "灯效"},
+    {"name": "色相\n+", "title": "色相增加", "shortName": "色相+"},
+    {"name": "色相\n-", "title": "色相减小", "shortName": "色相-"},
+    {"name": "饱和\n+", "title": "饱和度增加", "shortName": "饱和+"},
+    {"name": "饱和\n-", "title": "饱和度减小", "shortName": "饱和-"},
+    {"name": "亮度\n+", "title": "亮度增加", "shortName": "亮度+"},
+    {"name": "亮度\n-", "title": "亮度减小", "shortName": "亮度-"},
+    {"name": "速度\n+", "title": "灯效速度增加", "shortName": "速度+"},
+    {"name": "速度\n-", "title": "灯效速度减小", "shortName": "速度-"},
+    {"name": "TO(2)", "title": "切换到第 2 层（VIA 可编辑）", "shortName": "TO(2)"},
+    {"name": "TO(3)", "title": "切换到第 3 层（VIA 可编辑）", "shortName": "TO(3)"},
+    {"name": "FN(2)", "title": "按住临时第 2 层（FN 灯变色）", "shortName": "FN(2)"},
+    {"name": "FN(3)", "title": "按住临时第 3 层（FN 灯变色）", "shortName": "FN(3)"}
+  ],
+  "menus": [
+    {
+      "label": "灯光",
+      "content": [
+        {
+          "label": "背光",
+          "content": [
+            {
+              "label": "灯效",
+              "type": "dropdown",
+              "content": ["id_qmk_rgb_matrix_effect", 3, 2],
+              "options": ["全关", "单色", "全局循环", "左右循环", "上下循环", "彩虹流动", "色相波浪"]
+            },
+            {
+              "showIf": "{id_qmk_rgb_matrix_effect} != 0 ",
+              "label": "亮度",
+              "type": "range",
+              "options": [0, 255],
+              "content": ["id_qmk_rgb_matrix_brightness", 3, 1]
+            },
+            {
+              "showIf": "{id_qmk_rgb_matrix_effect} != 0 && {id_qmk_rgb_matrix_effect} != 1 ",
+              "label": "灯效速度",
+              "type": "range",
+              "options": [0, 255],
+              "content": ["id_qmk_rgb_matrix_effect_speed", 3, 3]
+            },
+            {
+              "showIf": "{id_qmk_rgb_matrix_effect} != 0 ",
+              "label": "颜色",
+              "type": "color",
+              "content": ["id_qmk_rgb_matrix_color", 3, 4]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "系统",
+      "content": [
+        {
+          "label": "恢复出厂设置",
+          "content": [
+            {
+              "label": "恢复出厂默认设置",
+              "type": "button",
+              "options": [1],
+              "content": ["id_system_eeprom_reset", 6, 1]
+            }
+          ]
+        },
+        {
+          "label": "更新固件",
+          "content": [
+            {
+              "label": "进入升级模式",
+              "type": "button",
+              "options": [1],
+              "content": ["id_system_bootloader_jump", 6, 2]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
