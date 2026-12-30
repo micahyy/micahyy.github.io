@@ -16,18 +16,9 @@
     ]
   },
   "customKeycodes": [
-    {"name": "拨盘\n-", "title": "拨盘反转（DIAL_ENABLE 关闭，本板无效）", "shortName": "拨盘-"},
-    {"name": "拨盘\n按下", "title": "拨盘按压（DIAL_ENABLE 关闭，本板无效）", "shortName": "拨盘B"},
-    {"name": "拨盘\n+", "title": "拨盘正转（DIAL_ENABLE 关闭，本板无效）", "shortName": "拨盘+"},
     {"name": "TO(0)", "title": "切换到第 0 层", "shortName": "TO(0)"},
     {"name": "TO(1)", "title": "切换到第 1 层", "shortName": "TO(1)"},
-    {"name": "FN(0)", "title": "按住临时第 0 层", "shortName": "FN(0)"},
     {"name": "MO(1)", "title": "按住临时第 1 层（FN 灯变色）", "shortName": "MO(1)"},
-    {"name": "TD(0)", "title": "停用：本固件未实现 Tap Dance", "shortName": "TD(0)"},
-    {"name": "TD(1)", "title": "停用：本固件未实现 Tap Dance", "shortName": "TD(1)"},
-    {"name": "TD(2)", "title": "停用：本固件未实现 Tap Dance", "shortName": "TD(2)"},
-    {"name": "TD(3)", "title": "停用：本固件未实现 Tap Dance", "shortName": "TD(3)"},
-    {"name": "TD(4)", "title": "停用：本固件未实现 Tap Dance", "shortName": "TD(4)"},
     {"name": "切换\n灯效", "title": "切换灯效模式", "shortName": "灯效"},
     {"name": "色相\n+", "title": "色相增加", "shortName": "色相+"},
     {"name": "色相\n-", "title": "色相减小", "shortName": "色相-"},
