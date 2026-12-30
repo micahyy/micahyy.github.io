@@ -31,7 +31,9 @@
     {"name": "TO(2)", "title": "切换到第 2 层（VIA 可编辑）", "shortName": "TO(2)"},
     {"name": "TO(3)", "title": "切换到第 3 层（VIA 可编辑）", "shortName": "TO(3)"},
     {"name": "FN(2)", "title": "按住临时第 2 层（FN 灯变色）", "shortName": "FN(2)"},
-    {"name": "FN(3)", "title": "按住临时第 3 层（FN 灯变色）", "shortName": "FN(3)"}
+    {"name": "FN(3)", "title": "按住临时第 3 层（FN 灯变色）", "shortName": "FN(3)"},
+    {"name": "恢复\n出厂", "title": "恢复出厂设置（仅本板默认在第 3 层）", "shortName": "恢复出厂"},
+    {"name": "进\nBoot", "title": "进入 Bootloader 升级模式（仅本板默认在第 2 层）", "shortName": "Boot"}
   ],
   "menus": [
     {
