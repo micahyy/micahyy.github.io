@@ -33,7 +33,8 @@
     {"name": "FN(2)", "title": "按住临时第 2 层（FN 灯变色）", "shortName": "FN(2)"},
     {"name": "FN(3)", "title": "按住临时第 3 层（FN 灯变色）", "shortName": "FN(3)"},
     {"name": "恢复\n出厂", "title": "恢复出厂设置（仅本板默认在第 3 层）", "shortName": "恢复出厂"},
-    {"name": "进\nBoot", "title": "进入 Bootloader 升级模式（仅本板默认在第 2 层）", "shortName": "Boot"}
+    {"name": "进\nBoot", "title": "进入 Bootloader 升级模式（仅本板默认在第 2 层）", "shortName": "Boot"},
+    {"name": "开关\n灯", "title": "开关轴灯（关掉再按恢复上次灯效），对应 DS17 的 RGB_TOG，默认在第 1 层的 7 键", "shortName": "开关灯"}
   ],
   "menus": [
     {
@@ -46,7 +47,7 @@
               "label": "灯效",
               "type": "dropdown",
               "content": ["id_qmk_rgb_matrix_effect", 3, 2],
-              "options": ["全关", "单色", "全局循环", "左右循环", "上下循环", "彩虹流动", "色相波浪", "对角流水", "棋盘闪烁", "双色横带", "逐行阶梯", "左右双色"]
+              "options": ["全关", "单色", "全局循环", "左右循环", "上下循环", "彩虹流动", "色相波浪", "对角流水", "棋盘闪烁", "双色横带"]
             },
             {
               "showIf": "{id_qmk_rgb_matrix_effect} != 0 ",
