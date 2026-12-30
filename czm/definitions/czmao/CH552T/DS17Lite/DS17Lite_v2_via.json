@@ -31,7 +31,8 @@
     {"name": "TO(2)", "title": "切换到第 2 层（VIA 可编辑）", "shortName": "TO(2)"},
     {"name": "TO(3)", "title": "切换到第 3 层（VIA 可编辑）", "shortName": "TO(3)"},
     {"name": "FN(2)", "title": "按住临时第 2 层（FN 灯变色）", "shortName": "FN(2)"},
-    {"name": "FN(3)", "title": "按住临时第 3 层（FN 灯变色）", "shortName": "FN(3)"}
+    {"name": "FN(3)", "title": "按住临时第 3 层（FN 灯变色）", "shortName": "FN(3)"},
+    {"name": "开关\n灯", "title": "开关轴灯（关↔恢复上次灯效），默认 FN+7", "shortName": "开关灯"}
   ],
   "menus": [
     {
@@ -44,7 +45,7 @@
               "label": "灯效",
               "type": "dropdown",
               "content": ["id_qmk_rgb_matrix_effect", 3, 2],
-              "options": ["全关", "单色", "全局循环", "左右循环", "上下循环", "彩虹流动", "色相波浪"]
+              "options": ["全关", "呼吸灯", "左右循环", "彩虹流动", "色相波浪"]
             },
             {
               "showIf": "{id_qmk_rgb_matrix_effect} != 0 ",
@@ -54,7 +55,7 @@
               "content": ["id_qmk_rgb_matrix_brightness", 3, 1]
             },
             {
-              "showIf": "{id_qmk_rgb_matrix_effect} != 0 && {id_qmk_rgb_matrix_effect} != 1 ",
+              "showIf": "{id_qmk_rgb_matrix_effect} != 0 ",
               "label": "灯效速度",
               "type": "range",
               "options": [0, 255],
